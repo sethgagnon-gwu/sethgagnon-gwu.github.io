@@ -1,0 +1,28 @@
+title: Seth Gagnon
+description: >-
+  Personal academic website — X-ray astronomy, pulsar wind nebulae,
+  and high-energy astrophysics.
+url: "https://sethgagnon-gwu.github.io"
+baseurl: ""
+
+theme: minima
+minima:
+  skin: classic
+  nav_pages:
+    - research.md
+    - publications.md
+    - cv.md
+    - contact.md
+  social_links:
+    - { platform: github,  user_url: "https://github.com/sethgagnon-gwu" }
+    # - { platform: orcid,   user_url: "https://orcid.org/YOUR-ORCID-ID" }
+    # - { platform: linkedin, user_url: "https://www.linkedin.com/in/YOUR-LINKEDIN" }
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+markdown: kramdown
+
+# GitHub Pages builds automatically on every push to main — no build step needed.

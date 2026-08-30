@@ -1,0 +1,23 @@
+---
+---
+
+@import "minima";
+
+// Small tweaks to make the default Minima theme feel a bit more like a
+// personal academic page. Edit freely — this is just a starting point.
+
+.site-header {
+  border-top: 5px solid #2a6f97;
+}
+
+.site-title, .site-title:visited {
+  font-weight: 600;
+}
+
+.post-content, .page-content {
+  h2 {
+    margin-top: 2em;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 0.25em;
+  }
+}

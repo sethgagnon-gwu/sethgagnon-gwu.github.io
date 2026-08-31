@@ -39,6 +39,20 @@ body {
   max-width: 700px;
 }
 
+// Center page body copy to match the centered masthead above it.
+.page-content .wrapper {
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+// Keep list markers close to the centered text block instead of
+// pinned to the far-left edge of the (wide) container.
+.page-content ul, .page-content ol {
+  display: inline-block;
+  text-align: left;
+}
+
 a {
   color: var(--ink);
   text-decoration-color: rgba(27, 58, 92, 0.35);

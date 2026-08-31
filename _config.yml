@@ -25,4 +25,13 @@ plugins:
 
 markdown: kramdown
 
+# Folders/files Jekyll should NOT try to build into pages. Without this,
+# any .md file anywhere in the repo (e.g. cv-source/README.md) gets turned
+# into a live page on the site.
+exclude:
+  - cv-source
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+
 # GitHub Pages builds automatically on every push to main — no build step needed.

@@ -1,0 +1,173 @@
+---
+---
+
+@import "minima";
+
+// ============================================================
+// Observatory Log — a paper-and-ink theme built around a single
+// "cyanotype blue" ink accent, an editorial serif for headings,
+// a classic book serif for body text, and a monospace utility
+// face for labels/nav. Edit the variables below to retheme.
+// ============================================================
+
+:root {
+  --paper: #eef1ee;
+  --surface: #ffffff;
+  --ink: #1b3a5c;
+  --text: #1f2622;
+  --text-muted: #5b645d;
+  --border: #c4cbc3;
+}
+
+$font-body: 'Libre Caslon Text', Georgia, 'Times New Roman', serif;
+$font-display: 'Fraunces', Georgia, serif;
+$font-mono: 'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+
+// ---------- base ----------
+html, body {
+  background: var(--paper);
+  color: var(--text);
+}
+
+body {
+  font-family: $font-body;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.page-content, .post-content {
+  max-width: 700px;
+}
+
+a {
+  color: var(--ink);
+  text-decoration-color: rgba(27, 58, 92, 0.35);
+}
+a:hover {
+  color: var(--ink);
+  text-decoration-color: var(--ink);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: $font-display;
+  font-weight: 600;
+  color: var(--text);
+  letter-spacing: -0.01em;
+}
+
+.page-heading, h1.page-heading, .post-title {
+  font-family: $font-display;
+  font-weight: 600;
+  font-size: 30px;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 12px;
+  margin-bottom: 24px;
+}
+
+blockquote {
+  border-left: 2px solid var(--ink);
+  color: var(--text-muted);
+  font-family: $font-display;
+  font-style: italic;
+}
+
+code, pre {
+  font-family: $font-mono;
+}
+
+.wrapper {
+  max-width: 800px;
+}
+
+// ---------- masthead (replaces minima's default .site-header) ----------
+.masthead-rule {
+  border-top: 1.5px solid var(--ink);
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 30px;
+
+  &.thin {
+    border-top: 1px solid var(--border);
+  }
+}
+
+.masthead-inner {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 26px 30px 18px;
+  text-align: center;
+}
+
+.masthead-name {
+  display: inline-block;
+  font-family: $font-display;
+  font-weight: 600;
+  font-size: 34px;
+  color: var(--ink);
+  text-decoration: none;
+  letter-spacing: -0.01em;
+
+  &:hover { color: var(--ink); opacity: 0.85; }
+}
+
+.masthead-tagline {
+  font-family: $font-display;
+  font-style: italic;
+  font-weight: 500;
+  font-size: 16px;
+  color: var(--text-muted);
+  margin: 8px 0 0;
+}
+
+.masthead-nav {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 14px 30px;
+  text-align: center;
+  font-family: $font-mono;
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+
+  a {
+    color: var(--ink);
+    text-decoration: none;
+    margin: 0 12px;
+    padding-bottom: 2px;
+
+    &.current {
+      border-bottom: 1px solid var(--ink);
+    }
+    &:hover {
+      border-bottom: 1px solid var(--ink);
+    }
+  }
+}
+
+// ---------- footer (replaces minima's default 3-column footer) ----------
+.site-footer-obs {
+  margin-top: 60px;
+  padding-bottom: 40px;
+
+  p {
+    max-width: 800px;
+    margin: 18px auto 0;
+    padding: 0 30px;
+    text-align: center;
+    font-family: $font-mono;
+    font-size: 12px;
+    color: var(--text-muted);
+    letter-spacing: 0.03em;
+  }
+
+  a {
+    color: var(--text-muted);
+    text-decoration: underline;
+  }
+}
+
+// ---------- profile photo (about page) ----------
+img[alt="Photo"] {
+  border: 1px solid var(--border);
+  border-radius: 0;
+}

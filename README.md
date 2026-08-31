@@ -1,6 +1,6 @@
 # sethgagnon-gwu.github.io
 
-Personal academic website, built with [Jekyll](https://jekyllrb.com/) and the [Minima](https://github.com/jekyll/minima) theme, hosted for free on GitHub Pages.
+Personal academic website, built with [Jekyll](https://jekyllrb.com/) and the [Minima](https://github.com/jekyll/minima) theme (Observatory Log color/type overrides on top), hosted for free on GitHub Pages.
 
 ## How this works
 
@@ -13,7 +13,8 @@ Because this repo is named exactly `sethgagnon-gwu.github.io`, GitHub automatica
 - `_config.yml` — site title, description, nav, social links
 - `assets/images/` — put a profile photo here (e.g. `profile.jpg`) and reference it from `index.md`
 - `assets/CV.pdf` — put your CV PDF here (linked from `cv.md`)
-- `assets/css/style.scss` — visual tweaks on top of the Minima theme
+- `assets/main.scss` — the theme: colors, fonts, masthead/footer styling. This is the file minima's asset pipeline actually compiles to `/assets/main.css` — don't rename it or move it elsewhere, that's the one path Jekyll looks for.
+- `_includes/head.html`, `_includes/header.html`, `_includes/footer.html` — override the theme's default head/header/footer (Jekyll uses a site's own `_includes/` file over the theme's when both exist with the same name)
 
 Pages are written in Markdown with a small YAML header (the `---` block) — you don't need to know HTML to edit content.
 

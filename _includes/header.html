@@ -1,0 +1,19 @@
+<header class="masthead">
+  <div class="masthead-rule"></div>
+  <div class="masthead-inner">
+    <a class="masthead-name" href="{{ "/" | relative_url }}">{{ site.title | default: site.github.repository_nwo }}</a>
+    {%- if site.description -%}
+      <p class="masthead-tagline">{{ site.description }}</p>
+    {%- endif -%}
+  </div>
+  <div class="masthead-rule thin"></div>
+  <nav class="masthead-nav">
+    <a href="{{ "/" | relative_url }}"{% if page.url == "/" or page.url == "/index.html" %} class="current"{% endif %}>About</a>
+    {%- for path in site.minima.nav_pages -%}
+      {%- assign my_page = site.pages | where: "name", path | first -%}
+      {%- if my_page -%}
+        <a href="{{ my_page.url | relative_url }}"{% if page.url == my_page.url %} class="current"{% endif %}>{{ my_page.title | default: my_page.name }}</a>
+      {%- endif -%}
+    {%- endfor -%}
+  </nav>
+</header>

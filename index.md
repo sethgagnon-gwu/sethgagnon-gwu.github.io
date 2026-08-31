@@ -3,7 +3,7 @@ layout: home
 title: About
 ---
 
-![Photo](assets/images/profile.jpg){: width="180" style="float:right; margin-left:1.5em; border-radius:6px;"}
+![Photo](assets/images/profile.jpg){: width="180" style="float:right; margin-left:1.5em;"}
 
 I'm Seth Gagnon, [YOUR TITLE — e.g. PhD candidate / postdoc] at [YOUR INSTITUTION]. I study **pulsar wind nebulae (PWNe)** using X-ray observations from the *Chandra X-ray Observatory*, working on spectral fitting, morphology, and connecting X-ray geometry to pulsar viewing angle and gamma-ray pulse profiles.
 

@@ -35,23 +35,11 @@ body {
   line-height: 1.6;
 }
 
-.page-content, .post-content {
-  max-width: 700px;
-}
-
-// Center page body copy to match the centered masthead above it.
-.page-content .wrapper {
-  text-align: center;
-  margin-left: auto;
-  margin-right: auto;
-}
-
-// Keep list markers close to the centered text block instead of
-// pinned to the far-left edge of the (wide) container.
-.page-content ul, .page-content ol {
-  display: inline-block;
-  text-align: left;
-}
+// Note: no max-width/margin override on .page-content itself — minima's
+// own .wrapper (nested inside it) already carries max-width + auto
+// margins to center the content column. Adding a second constraint
+// here without matching auto margins is what pinned the column to
+// the left edge before; leave this block alone.
 
 a {
   color: var(--ink);

@@ -1,0 +1,241 @@
+% ============================================================
+%  Academic CV template — Seth Gagnon
+%  Compile with: pdflatex cv.tex   (run twice if you add citations)
+%  Only uses packages that ship with any standard TeX distribution
+%  (TeX Live / MacTeX) — no exotic dependencies required.
+% ============================================================
+\documentclass[11pt,letterpaper]{article}
+
+\usepackage[margin=0.85in]{geometry}
+\usepackage{mathpazo}                 % Palatino-based text + math font
+\usepackage[T1]{fontenc}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\usepackage{ragged2e}
+\usepackage{microtype}
+
+% ---------- colors ----------
+% Same accent blue as sethgagnon-gwu.github.io — change this one line
+% to re-theme the whole document.
+\definecolor{accent}{HTML}{2A6F97}
+
+% ---------- section styling ----------
+\titleformat{\section}
+  {\large\bfseries\color{accent}}
+  {}{0em}{}
+  [\vspace{-0.6em}\color{accent}\titlerule\vspace{0.4em}]
+\titlespacing{\section}{0pt}{1.4em}{0.6em}
+
+% ---------- entry macro ----------
+% Usage: \cventry{Date range}{Title / role}{Organization}{Location}
+% Follow with an itemize block (or nothing) for details.
+\newcommand{\cventry}[4]{%
+  \vspace{3pt}%
+  \noindent
+  \begin{minipage}[t]{0.76\textwidth}
+    \textbf{#2} \\[1pt]
+    \textit{#3}, #4
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.22\textwidth}
+    \raggedleft\small\textcolor{gray}{#1}
+  \end{minipage}\\[4pt]
+}
+
+% tighter, cleaner bullet lists for descriptions under an entry
+\setlist[itemize]{leftmargin=1.4em, itemsep=1pt, topsep=2pt, parsep=0pt}
+\newenvironment{cvitems}{\begin{itemize}}{\end{itemize}}
+
+\pagestyle{empty}
+
+\begin{document}
+
+% ============================================================
+% HEADER — replace with your details
+% ============================================================
+\begin{center}
+  {\Huge \textbf{Seth Gagnon}} \\[6pt]
+  {\large PhD Candidate, Department of Physics, The George Washington University} \\[2pt]
+  % {\large Department of Physics, The George Washington University} \\[8pt]
+  \small
+  \href{mailto:sethgagnon@gwmail.gwu.edu}{sethgagnon@gwmail.gwu.edu}
+  \;\textbullet\;
+  \href{https://sethgagnon-gwu.github.io}{sethgagnon-gwu.github.io}
+  \;\textbullet\;
+  \href{https://github.com/sethgagnon-gwu}{github.com/sethgagnon-gwu}
+  % \;\textbullet\;
+  % [City, State]
+\end{center}
+
+% ============================================================
+\section{Research Interests}
+% One or two lines — the elevator pitch for someone skimming your CV.
+High-energy astrophysics; 
+X-ray observations of pulsar wind nebulae (PWNe); 
+spectral and morphological analysis with \emph{Chandra}; 
+% connecting nebular geometry to pulsar viewing angle and gamma-ray pulse profiles.
+
+% ============================================================
+\section{Education}
+
+\cventry{2022--present}{Ph.D. in Physics}{The George Washington University}{Washington, DC}
+\begin{cvitems}
+  \item Dissertation: \textit{Investigating Particle Acceleration and Structural Morphology of Pulsar Wind Nebulae}
+  \item Advisor: Oleg Kargaltsev
+\end{cvitems}
+
+\cventry{2016--2021}{B.S. in Physics \& Mathematics, Minor in Astronomy}{Central Connecticut State University}{New Britain, CT}
+\begin{cvitems}
+  \item Magna cum laude
+  \item Honors Thesis: \textit{Going to Mars: A comprehensive analysis of the challenges of the next step of the space race}
+\end{cvitems}
+
+% ============================================================
+\section{Research Experience}
+
+\cventry{2022--present}{Graduate Research Assistant}{The George Washington University}{Washington, DC}
+\begin{cvitems}
+  \item PWNe
+\end{cvitems}
+
+\cventry{Spring 2026}{Research Assistant}{The Flatiron Institute}{New York, NY}
+\begin{cvitems}
+  \item PXFs with Entity
+\end{cvitems}
+
+% ============================================================
+\section{Teaching Experience}
+
+\cventry{2021--present}{Private Tutor}{Wyzant}{}
+% \begin{cvitems}
+%   \item {[}One line on what you do / your research group]
+% \end{cvitems}
+
+\cventry{2022--2024}{Graduate Teaching Assistant}{The George Washington University}{Washington, DC}
+\begin{cvitems}
+  \item Intro Astro Lab, Physics 1, Physics 2
+\end{cvitems}
+
+\cventry{20XX--20XX}{Physics Tutor}{Central Connecticut State University}{New Britain, CT}
+\begin{cvitems}
+  \item Tutored students in introductory physics courses, including mechanics, electricity and magnetism, and thermodynamics.
+\end{cvitems}
+
+% ============================================================
+\section{Outreach \& Mentoring}
+
+\cventry{2025--present}{Graduate Student Spokesperson}{The George Washington University}{Washington, DC}
+\begin{cvitems}
+  \item Town Halls, etc.
+\end{cvitems}
+
+\cventry{2025--present}{Organizer}{Astro grad student journal club}{Washington, DC}
+\begin{cvitems}
+  \item Organize and lead a journal club for astronomy graduate students in the DC area, where we discuss recent research papers and developments in the field.
+\end{cvitems}
+
+\cventry{Summer 2026}{Organizing Committee Lead}{AstroCon DC}{Washington, DC}
+\begin{cvitems}
+  \item Student-led conference for astro grad students in the DC area
+  \item tips+tricks talk, town hall
+  \item link to website
+\end{cvitems}
+
+\cventry{20XX--20XX}{Panelist}{}{}
+\begin{cvitems}
+  \item CCAS grad student panel
+  \item SPS grad student panel
+  \item CCAS orientation panel
+\end{cvitems}
+
+\cventry{20XX-20XX}{Volunteer}{Astronomy on the Mall}{Washington, DC}
+\begin{cvitems}
+  \item Volunteered at Astronomy on the Mall, an annual public outreach event in Washington, DC, where attendees can observe celestial objects through telescopes and learn about astronomy from experts.
+\end{cvitems}
+
+\cventry{20XX--20XX}{Physics Club President}{Central Connecticut State University}{New Britain, CT}
+\begin{cvitems}
+  \item Led the physics club and organized events for members. Colloquia, Physics day, Conferences, etc.
+\end{cvitems}
+
+% ============================================================
+\section{Accepted Proposals}
+\begin{cvitems}
+  \item \textit{Chandra} X-ray Observatory, Cycle 28, 2026, ``The Magnetosphere-PWN Connection: Resolving the X-ray PWN around the
+Radio- and Gamma-ray-quiet PSR J1838--0655'' (PI)
+\end{cvitems}
+
+% ============================================================
+\section{Publications}
+% Newest first. Mark your own name in \textbf{} so it's easy to spot.
+% For a long publication list, consider generating this section from
+% an ADS BibTeX export with natbib/bibtex instead of listing by hand.
+\begin{enumerate}[leftmargin=1.6em, itemsep=4pt]
+  \item J1303 paper (in prep)
+  \item J1702 paper (in prep)
+  \item X-ray pop study paper (in prep)
+  \item 3C58 paper (in prep)
+  \item Lighthouse paper (in prep)
+  \item PXF paper (in prep)
+  \item CTA1 paper (feature on Space.com?)
+  \item J1740 paper
+  \item AXIS white paper?
+  \item J1849 paper (featured on AAS Nova?)
+  \item SWIFT DGPS paper
+  \item undergrad papers?
+\end{enumerate}
+
+% ============================================================
+\section{Grants \& Fellowships}
+\begin{cvitems}
+  \item {[}Fellowship/grant name], [Awarding body], [Year]
+\end{cvitems}
+
+% ============================================================
+\section{Awards \& Honors}
+\begin{cvitems}
+  \item {[}Award name], [Awarding body], [Year]
+\end{cvitems}
+
+% ============================================================
+\section{Talks \& Presentations}
+\begin{cvitems}
+  % \item ``[Talk title],'' [Conference name], [Location], [Year]
+  \item ACDC tips+tricks talk?
+  \item ACDC science talk
+  \item ``Linking Pulsar Geometry and Particle Acceleration: A Population Study of PWNe Observed by Chandra,'' Neutron Stars and Nebulae: Habitats for photons, cosmic rays and other animals, Skukuza, Kruger National Park, South Africa, August 9--14, 2026 \textit{(Solicited talk)}
+  \item ``Exploring Pulsar Wind Nebulae Across the Electromagnetic Spectrum,'' Galactic Frontiers 2026: Advancing X-Ray Astronomy in a Multiwavelength Universe, Bad Honnef, Germany, June 14--18, 2026 \textit{(Poster presentation)}
+  \item ``Geometry and Efficiency of PWNe from CXO Observations,'' The X-Ray Universe 2026, Elche, Spain, June 8--11, 2026 \textit{(Oral presentation)}
+  \item ``Lighthouse poster?,'' The X-Ray Universe 2026, Elche, Spain, June 8--11, 2026 \textit{(Poster presentation)}
+  \item ``J1740 poster?,'' The X-Ray Universe 2026, Elche, Spain, June 8--11, 2026 \textit{(Poster presentation)}
+  \item ``X-ray Observations of Lighthouse Pulsar Wind Nebula and its remarkable filament,'' NewAthena Rising: SWG4 conference, Barcelona, Spain, June 2--5, 2026 \textit{(Oral presentation)}
+  \item ``[Talk title],'' CDHY PeVatron workshop, [Location], [Year] \textit{(Oral presentation)}
+  \item ``CTA1 talk,'' ACDC 2025, [Location], [Year] \textit{(Oral presentation)}
+  \item ``Apparently something that got best poster, I think I reused some CXO pop study poster,'' ACDC, [Location], [Year] \textit{(Poster presentation)}
+  \item ``[Talk title],'' Columbia University PWNe workshop 2025, [Location], [Year] \textit{(Oral presentation)}
+  \item ``[Poster title],'' AXIS conference, [Location], [Year] \textit{(Poster presentation)}
+  \item ``[Poster title],'' CCAS 2025 thing, [Location], [Year] \textit{(Poster presentation)}
+  \item ``[Poster title],'' CXO symposium, [Location], [Year] \textit{(Poster presentation)}
+  \item ``[Poster title],'' Fermi symposium, [Location], [Year] \textit{(Poster presentation)}
+  \item ``[Talk title],'' Columbia University PWNe workshop 2024, [Location], [Year] \textit{(Oral presentation)}
+  \item ``[Poster title],'' SNR 2024, [Crete], [Year] \textit{(Poster presentation)}
+  \item ``[Poster that won award title],'' CCAS 2024 thing, [Location], [Year] \textit{(Poster presentation)}
+  \item ``[J1849 Poster title],'' ACDC 2024, [Location], [Year] \textit{(Oral presentation)}
+  \item undergrad presentations?
+\end{cvitems}
+
+% ============================================================
+\section{Professional Service}
+\begin{cvitems}
+  \item NewAthena Compact Object Working Group, 2025--present?
+  \item AXIS Compact Object Working Group, 2024--2025?
+  \item NASA ROSES panel Executive Secretary, Summer 2024?
+\end{cvitems}
+
+% ============================================================
+\section{Technical Skills}
+\noindent\textbf{Software:} CIAO, DS9, XSPEC, Python (NumPy, SciPy, Astropy, Matplotlib, Sklearn), Git, HPC \\
+\noindent\textbf{Languages:} [any relevant languages]
+
+\end{document}
